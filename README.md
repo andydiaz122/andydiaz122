@@ -52,7 +52,7 @@ I built the research system around Python, computer vision, pose estimation, cou
 
 I built APOLLO to predict bookmaker error rather than raw match outcome, calibrate the resulting probabilities, and size positions with fractional Kelly plus a Brier-based brake.
 
-The system deployed $20,000 of live capital, completed 553 resolved bets, and reported +$4,304.38 cumulative P&L. Its out-of-sample backtest reported +2.71% ROI per bet and 1.87 annualized Sharpe—but the Sharpe interval crosses zero. I publish both because the interval is part of the result.
+The system deployed $20,000 of live capital, completed 553 resolved bets, and reported +$4,304.38 cumulative P&L. Its out-of-sample backtest reported +2.71% ROI per bet and 1.87 annualized Sharpe with a 95% interval of [-0.29, +4.00]. I publish both because the interval is part of the result.
 
 Live betting is paused. The public dashboard attributes the pause to sportsbook rate limits; it does not independently establish the cause. The durable evidence is the full operating loop: point-in-time inputs, calibrated estimates, real-capital sizing, monitoring, and a documented paused state.
 
