@@ -1,99 +1,138 @@
 # Andrew Diaz
 
-**I build proprietary prediction infrastructure for the physical world.**
+**Solo founder of DMG Analytics, building broadcast-video biomechanics data for prediction-market and sports-market researchers.**
 
-B.S. Electrical Engineering, University of Florida | 10,000 hours professional poker | Solo technical founder
+I turn ordinary sports footage into candidate measurements that existing datasets do not contain—depth-axis posture, movement with model-reported uncertainty, and other signals a design partner can test against real decisions without installing new hardware.
 
----
+> Working thesis: when the useful dataset does not exist, build the sensor.
 
-## Projects
-
-### CPR Table Tennis V9.0 — Live Prediction Daemon
-Live-market prediction system running against Czech Liga Pro with real capital.
-
-| Metric | Value |
-|--------|-------|
-| Model | CatBoost residual with 4-gate defensive overlay |
-| Capital Deployed | $20,000 |
-| Backtest Bets | 3,332 |
-| ROI | 2.09% |
-| Sharpe Ratio | 1.21 |
-| Defensive Gates | Calibration · Edge threshold · Kelly fractional sizing · Correlation filter |
-
-`[REDACTED: Proprietary alpha thresholds and feature importance rankings]`
+[Visit AndrewDiaz.io](https://andrewdiaz.io/) · [Explore Panopticon](https://panopticon-live.vercel.app/) · [Review APOLLO V9.3](https://andydiaz122.github.io/cpr-table-tennis-website/) · [View the extended portfolio](docs/portfolio.md)
 
 ---
 
-### CV Pipeline — Physical World Data Extraction
-Computer vision system extracting proprietary telemetry from raw sports footage.
+## What I'm building
 
-| Metric | Value |
-|--------|-------|
-| Model | YOLO11m-Pose |
-| Keypoints Tracked | 17 per frame |
-| Frames Processed | 465,000+ |
-| Mapping | Homography-projected court coordinates |
-| Output | Proprietary feature vectors for downstream prediction models |
+**DMG Analytics** is developing a proprietary data layer for sports prediction. The current technical program, **Panopticon**, asks whether one ordinary lawn-tennis broadcast camera can produce decision-useful biomechanical measurements.
 
-`[REDACTED: Proprietary feature engineering pipeline and court mapping parameters]`
+DMG Analytics' current customer hypothesis is prediction-market and sports-market research. Panopticon's public research artifact intentionally makes no betting or trading claim; it is the measurement-validation layer, not evidence that a commercial market signal already exists.
 
----
+The work is early and deliberately testable. Current results support N=1 measurement-feasibility claims; they do not yet show that the measurements predict fatigue, performance, or market outcomes. A two-camera ground-truth experiment and an N=40 clustered-panel experiment are the next gates.
 
-### Project ORION — ATP Challenger Telemetry
-Prediction system targeting structural inefficiency in underserved tennis markets.
+**APOLLO V9.3** is separate execution evidence from Czech Liga Pro **table tennis**. It is a statistical CatBoost system—not a computer-vision product—and shows how I take a quantitative idea through calibration, sizing, live deployment, monitoring, risk controls, and a documented paused state.
 
-| Metric | Value |
-|--------|-------|
-| Target | ATP Challenger-level matches |
-| Model | CatBoost + isotonic calibration |
-| Edge Source | Thin market pricing inefficiency + proprietary telemetry features |
-| Status | Active development |
+## Public proof
 
-`[REDACTED: Calibration curves, market selection criteria, and edge decay analysis]`
+- **$20,000 live capital deployed; 553-bet deployment completed; +$4,304.38 cumulative P&L** — APOLLO's public live record, now paused. [Inspect the APOLLO live record](https://andydiaz122.github.io/cpr-table-tennis-website/#live).
+- **4,204 qualifying out-of-sample bets; +2.71% ROI/bet; 1.87 annualized Sharpe** — positive backtest evidence, with a 95% Sharpe interval of [-0.29, +4.00]. [Inspect APOLLO validation](https://andydiaz122.github.io/cpr-table-tennis-website/#validation).
+- **N=1 candidate depth-axis posture and model-reported kinematics** — feasibility evidence for a single-camera biomechanics sensor; physical ground truth and predictive validity remain open. [Read the Panopticon overview report](https://panopticon-live.vercel.app/research/doc/overview-report).
+- **599 upstream additions across six files** — agent tooling and tests merged in NanoClaw PR #233. [Inspect the merged pull request](https://github.com/affaan-m/ECC/pull/233).
+
+The [public evidence ledger](docs/public-evidence.md) records the scope and refresh trigger for each headline claim.
 
 ---
 
-### Mecatos / Pan de Bono — Production ML for SMB
-Demand forecasting deployed at a real bakery with real revenue.
+## Flagship systems
 
-| Metric | Value |
-|--------|-------|
-| Transactions Analyzed | 179,000 |
-| Business Revenue | $3.1M |
-| Model | Two-Stage Hurdle Model |
-| Use Case | Daily demand forecasting, inventory optimization |
+### Panopticon Live — broadcast biomechanics research
 
----
+[Open Panopticon Live](https://panopticon-live.vercel.app/) · [Read the Panopticon report](https://panopticon-live.vercel.app/research/doc/overview-report) · [Read the Panopticon case study](docs/case-studies/panopticon.md)
 
-## Open Source
+Panopticon focuses on two difficult outputs:
 
-- **NanoClaw PR #233** — Merged to a 144K-star repository. 599 lines of code, 14 tests.
+1. **Candidate depth-axis posture:** an N=1 result indicates a trunk-posture component that an image-plane angle does not capture; its magnitude is not independently certified.
+2. **Kinematics with reported uncertainty:** displacement is supported by a synthetic round trip, pending physical ground truth; uncertainty remains model-reported and calibration-dependent.
 
----
+I built the research system around Python, computer vision, pose estimation, court geometry, homography, Kalman/RTS smoothing, uncertainty propagation, and a Next.js/React evidence interface.
 
-## Tech Stack
+**Current limitation:** the July 2026 report contains zero evidence that the observed degradation predicts fatigue or performance. The measurement and predictive claims face separate experiments, and a null remains possible.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat&logo=duckdb&logoColor=black)
-![Polars](https://img.shields.io/badge/Polars-CD792C?style=flat&logo=polars&logoColor=white)
-![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=flat&logoColor=black)
-![YOLO](https://img.shields.io/badge/YOLOv11-00FFFF?style=flat&logoColor=black)
-![Claude](https://img.shields.io/badge/Claude_Code-7C3AED?style=flat&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
+### APOLLO V9.3 — from backtest to live deployment and risk controls
 
----
+[Open the APOLLO dashboard](https://andydiaz122.github.io/cpr-table-tennis-website/) · [Read the APOLLO case study](docs/case-studies/apollo.md)
 
-## Infrastructure
+I built APOLLO to predict bookmaker error rather than raw match outcome, calibrate the resulting probabilities, and size positions with fractional Kelly plus a Brier-based brake.
 
-- **143** Claude Code skills | **28** agents | **59** commands | **24** plugins
-- Production orchestration via Claude Code subagents + Bash pipelines
-- DuckDB + Polars for analytical workloads
+The system deployed $20,000 of live capital, completed 553 resolved bets, and reported +$4,304.38 cumulative P&L. Its out-of-sample backtest reported +2.71% ROI per bet and 1.87 annualized Sharpe with a 95% interval of [-0.29, +4.00]. I publish both because the interval is part of the result.
+
+Live betting is paused. The public dashboard attributes the pause to sportsbook rate limits; it does not independently establish the cause. The durable evidence is the full operating loop: point-in-time inputs, calibrated estimates, real-capital sizing, monitoring, and a documented paused state.
+
+AndrewDiaz.io contains an earlier APOLLO snapshot. The public dashboard linked above is the canonical source for current status and metrics.
 
 ---
 
-## Contact
+## Selected public work
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/andrew-diaz-877360124)
-[![Website](https://img.shields.io/badge/Website-000000?style=flat&logo=safari&logoColor=white)](https://andrewdiaz.io)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:andrew@dmgdecisions.ai)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/andydiaz122)
+### NanoClaw agent REPL
+
+[Inspect NanoClaw PR #233](https://github.com/affaan-m/ECC/pull/233) · [Read the NanoClaw case study](docs/case-studies/nanoclaw.md)
+
+My upstream contribution added persistent sessions, dynamic skill loading, Markdown-backed state, a zero-dependency Node.js REPL, tests, and documentation. It was merged in February 2026.
+
+### Earlier distributed-systems work
+
+[Inspect the Client-Server System repository](https://github.com/andydiaz122/Client-Server-System-)
+
+An earlier Python project implements a redundant client-server file system with networking, failure handling, and replicated storage. It shows the systems foundation beneath my current research work.
+
+The [extended portfolio](docs/portfolio.md) organizes additional work as **Now / Shipped / Research / Historical**, including private quantitative systems described only at a public-safe level.
+
+---
+
+## How I work
+
+### Separate the claim from the code
+
+A working pipeline proves that code runs. It does not prove that a measurement is accurate, a feature generalizes, or a strategy is monetizable. I keep those evidence paths separate.
+
+### Design the refutation first
+
+Before expanding a result, I define what would kill it. Panopticon's depth claims face multi-view ground truth. Its downstream thesis faces an N=40 predictive-validity test. APOLLO's backtest reports the confidence interval that weakens the headline estimate.
+
+### Preserve negative results
+
+Failed features, rejected hypotheses, and missed targets narrow the search space. I record them so the next iteration does not repeat the same mistake.
+
+<details>
+<summary><strong>Technical domains</strong></summary>
+
+#### Computer vision and geometry
+
+Python · OpenCV · YOLO pose estimation · monocular 3D priors · homography · Kalman/RTS smoothing · uncertainty propagation · video pipelines
+
+#### Quantitative modeling
+
+CatBoost · probability calibration · Brier scoring · walk-forward validation · bootstrap inference · Kelly sizing · market telemetry
+
+#### Data and product systems
+
+DuckDB · SQLite · PostgreSQL · Polars · Pydantic · FastAPI · TypeScript · React · Next.js · Astro · WebGL · Vercel · AWS
+
+#### Agent and evaluation systems
+
+Multi-agent research · orthogonal review · evaluation harnesses · evidence ledgers · cost and failure telemetry
+
+</details>
+
+---
+
+## Founder path
+
+I earned a B.S. in Electrical Engineering from the University of Florida, where signal processing and computer systems gave me the language to build what I could see in my head.
+
+After college, I spent seven years playing professional poker. Poker taught me to separate prediction from calibration, edge from variance, and position size from conviction. Those distinctions now shape how I build and evaluate technical systems.
+
+Today I am based in **Gainesville, Florida**, working across computer-vision research, quantitative modeling, data infrastructure, product engineering, and customer discovery as the solo founder of **DMG Analytics**. Separately, I participate in **DMG Decisions**, an analytics consultancy reflected in earlier personal-site copy; it is not the current DMG Analytics entity or founder structure.
+
+Outside the work, I play tennis and remain active in Gainesville's tennis community after previously volunteering and coaching beginner clinics for over a year. I keep returning to the same question: what valuable signal is present but still unread?
+
+## Work with me
+
+If you operate a prediction-market, sportsbook, or quantitative research workflow and want to test differentiated sports data against real decisions, I would like to compare notes. I am also interested in rigorous biomechanics validation and research-engineering collaborations.
+
+**Contact:** [Andrew Diaz on X / Twitter](https://x.com/ADiaz_NoLimit) · [Andrew Diaz on LinkedIn](https://www.linkedin.com/in/andrew-diaz-877360124/)
+
+[Visit AndrewDiaz.io](https://andrewdiaz.io/) · [Browse Andrew's GitHub](https://github.com/andydiaz122)
+
+---
+
+*Evidence sources checked: July 15, 2026. Scope and update triggers are recorded in the [public evidence ledger](docs/public-evidence.md).*
