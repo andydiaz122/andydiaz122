@@ -2,30 +2,24 @@
 
 [Back to the GitHub profile](../README.md) · [Review the public evidence ledger](public-evidence.md)
 
-This is the deeper operating record behind my main profile. It is organized by status so current company work, shipped artifacts, active research, and historical projects do not blur together.
+This is the deeper operating record behind my main profile. It is organized by status so active engineering work, shipped artifacts, private research, and historical projects do not blur together.
 
 ## Status key
 
-- **Now:** current company or research priority.
-- **Shipped:** publicly inspectable product, result, or merged contribution.
-- **Research:** active or private work described at a public-safe level.
-- **Historical:** foundational work, not my current company focus.
+- **Now:** active engineering or research priority.
+- **Shipped:** publicly inspectable artifact, completed record, or merged upstream contribution.
+- **Research:** private work described at a public-safe level.
+- **Historical:** foundational background work.
 
 ## Now
 
-### DMG Analytics
+### Applied AI, evaluation & simulation systems
 
-**My role:** solo founder<br>
-**Stage:** R&D and design-partner development<br>
-**Focus:** broadcast-video biomechanics data for sports prediction
+**My role:** systems engineer and builder<br>
+**Stage:** active development<br>
+**Focus:** deterministic simulation harnesses, multi-agent workflows, and local-first software tooling
 
-I am building a sensor and data layer that extracts candidate biomechanical signals from ordinary sports footage. Avoiding new venue hardware could let a design partner test differentiated data against existing research and decision workflows.
-
-The company customer hypothesis currently centers on prediction-market and sports-market research. The Panopticon artifact remains a measurement-research surface and intentionally makes no betting or trading claim.
-
-I also participate in DMG Decisions, a separate analytics consultancy represented in earlier AndrewDiaz.io copy. It is not DMG Analytics and is not the venture described in this section.
-
-**Current gate:** prove measurement accuracy and repeatability before claiming predictive or commercial value.
+I design applied AI and simulation tooling with explicit schema contracts, deterministic test suites, adversarial review gates, and strict privacy boundaries between local personal data and public-safe synthetic environments.
 
 ### Panopticon Live
 
@@ -44,16 +38,14 @@ I built Panopticon to test whether a single lawn-tennis broadcast camera can est
 ### APOLLO V9.3
 
 **My role:** quantitative researcher and operator<br>
-**Status:** completed live deployment; public results; private model<br>
-**Artifacts:** [Open the APOLLO dashboard](https://andydiaz122.github.io/cpr-table-tennis-website/) · [Read the APOLLO case study](case-studies/apollo.md)
+**Status:** completed personal-capital deployment (paused); public archive; private model<br>
+**Artifacts:** [Open the APOLLO archive](https://andydiaz122.github.io/cpr-table-tennis-website/) · [Read the APOLLO case study](case-studies/apollo.md)
 
-I carried this statistical table-tennis system from point-in-time data and probability calibration through real-capital sizing, live monitoring, risk controls, and a documented paused state.
+I carried this statistical Czech Liga Pro table-tennis system from point-in-time data and probability calibration through personal-capital sizing, live monitoring, risk controls, and a documented paused state.
 
-**Outcome:** $20,000 of live capital deployed; 553 resolved bets completed; +$4,304.38 cumulative P&L. The positive out-of-sample backtest reported a wide Sharpe interval that crosses zero.
+**Outcome:** $20,000 of personal capital deployed; 553 resolved bets completed (Feb 26 – Apr 19, 2026); +$4,304.38 cumulative P&L. The out-of-sample walk-forward backtest (4,204 bets) reported +2.71% ROI/bet and 1.87 annualized Sharpe with a 95% confidence interval of [-0.29, +4.00] that crosses zero.
 
-**Current status:** live betting is paused. APOLLO is execution evidence from a different sport and method; it is not Panopticon's signal source.
-
-AndrewDiaz.io contains an earlier APOLLO snapshot. The dashboard above is the canonical current status and metrics source.
+**Current status:** live betting is paused. APOLLO is execution evidence from a different sport and method; it does not use Panopticon or computer vision.
 
 ### NanoClaw agent REPL
 
@@ -66,32 +58,37 @@ My contribution added 599 lines and removed one across six files, including pers
 ### APOLLO public dashboard
 
 **My role:** author and publisher<br>
-**Status:** public source and deployment record<br>
+**Status:** public source and archived deployment record<br>
 **Artifact:** [Inspect the CPR table-tennis website repository](https://github.com/andydiaz122/cpr-table-tennis-website)
 
 I published APOLLO's thesis, completed live record, model architecture, backtest evidence, and caveats in a static web dashboard separate from the private model repository.
 
 ## Research
 
-### Private quantitative research systems
+### Private quantitative & event-contract systems (CPR Tennis Circuit)
 
 **My role:** architect and researcher<br>
 **Status:** private source; public-safe summary
 
-I build research infrastructure for sports and prediction markets around three recurring requirements:
+I build research infrastructure for sports and event-contract markets around three recurring requirements:
 
-- point-in-time collection and provenance;
-- fail-closed state boundaries and explicit evidence classes;
-- adversarial hypothesis review that records why an idea failed.
+- point-in-time data provenance, antisymmetric modeling, and retrospective-metadata leak audits;
+- adverse-selection controls and realistic point-by-point replay;
+- fail-closed execution state reconciliation backed by fault-injection regression tests.
 
-This work is described generically because active hypotheses, venues, execution logic, balances, and operational topology are not public portfolio material.
+This work is described at an architectural level because active hypotheses, live thresholds, feature weights, and operational topology are not public portfolio material.
 
-### Decision-optimization systems
+### Decision-optimization systems (Along Came Polly)
 
 **My role:** builder and operator<br>
 **Status:** private source; public-safe summary
 
-I have built operating tools that combine Bayesian updating, Kelly-style allocation, scenario analysis, and confidence tracking. Their purpose is practical: turn uncertain evidence into bounded, reversible decisions.
+An R&D decision framework combining Bayesian updating, Kelly-style allocation, scenario analysis, and confidence tracking (136 passing unit tests; zero external users).
+
+### Entity boundaries
+
+- **DMG Decisions:** separate analytics consultancy context; client identities and private client operating metrics are excluded from public portfolio surfaces.
+- **DMG Analytics:** separate exploratory applied-AI research concept; distinct from DMG Decisions and not presented as an active operating company with external revenue.
 
 ## Historical
 
@@ -101,36 +98,35 @@ I have built operating tools that combine Bayesian updating, Kelly-style allocat
 **Status:** public source<br>
 **Artifact:** [Inspect the Client-Server System repository](https://github.com/andydiaz122/Client-Server-System-)
 
-An earlier Python networking project implements a redundant client-server file system with replicated storage and failure handling. It represents my distributed-systems foundation rather than current DMG Analytics work.
+An earlier Python networking project implementing a redundant client-server file system with replicated storage and failure handling — part of my systems foundation.
 
 ### Electrical and physical-systems work
 
-Before the current company work, I held technical roles spanning embedded sensing, digital-signal-processing integration, industrial monitoring, and technical product analysis. Those experiences established the physical-systems thread that now appears in computer vision and data infrastructure.
+Earlier technical work spanning embedded sensing, digital signal processing, and systems design from my University of Florida B.S. Electrical Engineering foundation.
 
 ### Professional poker
 
-Seven years of professional poker supplied a practical education in calibration, expected value, adverse selection, bankroll constraints, and risk of ruin. It taught me that finding an edge and preserving capital are separate skills.
+Seven years of professional mid-stakes no-limit hold'em supplied a practical education in calibration, expected value, adverse selection, bankroll constraints, and risk of ruin.
 
 ## Technical map
 
-- **Computer vision:** Python, OpenCV, YOLO pose, monocular 3D, homography, Kalman/RTS smoothing, uncertainty propagation.
-- **Quantitative modeling:** CatBoost, calibration, Brier scoring, walk-forward validation, bootstrap inference, Kelly sizing.
-- **Data systems:** DuckDB, SQLite, PostgreSQL, Polars, Pydantic, structured ETL, point-in-time state.
-- **Product engineering:** TypeScript, React, Next.js, Astro, Preact, WebGL, Vercel.
-- **Research operations:** pre-registration, evidence ledgers, adversarial review, falsification gates, failure telemetry.
+- **Applied AI & agents:** multi-agent orchestration, evaluation harnesses, orthogonal review, deterministic testing, zero-dependency CLI/REPL tooling.
+- **Quantitative modeling:** CatBoost, antisymmetric ensembles, calibration, Brier scoring, walk-forward/CPCV validation, bootstrap inference, Monte Carlo simulation, Kelly sizing.
+- **Computer vision:** Python, OpenCV, YOLO pose, monocular 3D priors, homography, Kalman/RTS smoothing, uncertainty propagation.
+- **Data & product systems:** DuckDB, SQLite, PostgreSQL, Polars, Pydantic, FastAPI, TypeScript, React, Next.js, Astro, Preact, WebGL, Vercel, AWS.
 
 ## Community
 
 ### Gainesville and tennis
 
-I am based in Gainesville, Florida, where tennis is both a personal practice and a local-community anchor. I progressed from beginner to approximately USTA 4.5 over roughly five years, previously volunteered and coached beginner clinics at DB Racquet Club for over a year, and remain an active player in the Gainesville tennis community. I am not currently coaching there.
+Based in Gainesville, Florida, where tennis is both a personal practice and a local-community anchor. Progressed from beginner to approximately USTA 4.5 over roughly five years, previously volunteered and coached beginner clinics at DB Racquet Club for over a year, and remain an active player (not currently coaching).
 
-## Collaboration
+## Collaboration & roles
 
-I am interested in:
+Open to:
 
-- prediction-market, sportsbook, and quantitative design partnerships;
-- sports-computer-vision and biomechanics validation;
-- rigorous agent evaluation, provenance, and research engineering.
+- full-time Applied AI, ML Systems, and Quantitative Engineering roles (including scoped paid work trials);
+- technical forward-deployed engineering and evaluation-infrastructure roles;
+- rigorous computer-vision and quantitative research-engineering collaborations.
 
-[Contact Andrew Diaz on X / Twitter](https://x.com/ADiaz_NoLimit) · [Contact Andrew Diaz on LinkedIn](https://www.linkedin.com/in/andrew-diaz-877360124/) · [Visit AndrewDiaz.io](https://andrewdiaz.io/)
+[Email Andrew](mailto:adiazufgator@gmail.com) · [LinkedIn](https://www.linkedin.com/in/andrew-diaz-877360124/) · [X / Twitter](https://x.com/ADiaz_NoLimit) · [AndrewDiaz.io](https://andrewdiaz.io/)

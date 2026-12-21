@@ -29,7 +29,7 @@ The public dashboard reports the completed deployment:
 
 | Metric | Live result |
 |---|---:|
-| Capital deployed | $20,000 |
+| Capital deployed | $20,000 (personal capital) |
 | Resolved bets | 553 |
 | Cumulative P&L | +$4,304.38 |
 | Win rate | 53.1% |
@@ -68,4 +68,4 @@ The point estimate is positive. The confidence interval crosses zero. Both facts
 - a biomechanics or computer-vision advantage;
 - independently verified causality behind sportsbook restrictions.
 
-Numbers were rechecked against the public dashboard on July 15, 2026.
+Numbers were rechecked against the public dashboard on December 21, 2026.
