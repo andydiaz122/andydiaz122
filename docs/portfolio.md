@@ -112,7 +112,7 @@ Seven years of professional mid-stakes no-limit hold'em supplied a practical edu
 
 - **Applied AI & agents:** multi-agent orchestration, evaluation harnesses, orthogonal review, deterministic testing, zero-dependency CLI/REPL tooling.
 - **Quantitative modeling:** CatBoost, antisymmetric ensembles, calibration, Brier scoring, walk-forward/CPCV validation, bootstrap inference, Monte Carlo simulation, Kelly sizing.
-- **Computer vision:** Python, OpenCV, YOLO pose, monocular 3D priors, homography, Kalman/RTS smoothing, uncertainty propagation.
+- **Computer vision:** Python, OpenCV, RT-DETR, ViTPose, monocular 3D priors, homography, Kalman/RTS smoothing, uncertainty propagation.
 - **Data & product systems:** DuckDB, SQLite, PostgreSQL, Polars, Pydantic, FastAPI, TypeScript, React, Next.js, Astro, Preact, WebGL, Vercel, AWS.
 
 ## Community

@@ -22,7 +22,7 @@ Historical broadcast video enters an offline computer-vision pipeline. Player de
 The architecture includes:
 
 - single-camera broadcast ingestion;
-- pose and player-state recovery;
+- 2D pose and player-state recovery (RT-DETR and ViTPose);
 - court-plane geometry and homography;
 - monocular 3D priors for posture in the camera's hidden depth axis;
 - stride-based displacement estimation;
