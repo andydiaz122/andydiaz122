@@ -19,7 +19,7 @@ Systems Built
 ### **Table Tennis Quant System**
 [Archive](https://andydiaz122.github.io/cpr-table-tennis-website/) · [Case Study](docs/case-studies/apollo.md)
 
-Statistical CatBoost residual model for Czech Liga Pro table tennis (no computer vision) with probability calibration, fractional Kelly sizing, and a Brier-based risk brake.
+Statistical CatBoost residual model for Czech Liga Pro table tennis with probability calibration, fractional Kelly sizing, and a Brier-based risk brake.
 
 - Live personal-capital deployment (Feb 26 to Apr 19, 2026): $20,000 deployed, 553 resolved bets, +$4,304.38 cumulative P&L. Paused after accounts were stake-limited on Hard Rock Bet and BetOnline.
 - Walk-forward backtest: 4,204 qualifying bets, +2.71% ROI/bet, 1.87 annualized Sharpe (95% CI [-0.29, +4.00]).
