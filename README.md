@@ -10,7 +10,7 @@ I build machine-learning pipelines, quantitative trading and simulation systems,
 Systems Built
 -------------
 
-### APOLLO V9.3 (Table Tennis)
+### **Table Tennis Quant System**
 [Archive](https://andydiaz122.github.io/cpr-table-tennis-website/) · [Case Study](docs/case-studies/apollo.md)
 
 Statistical CatBoost residual model for Czech Liga Pro table tennis (no computer vision) with probability calibration, fractional Kelly sizing, and a Brier-based risk brake.
