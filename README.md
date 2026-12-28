@@ -1,7 +1,7 @@
 Andrew Diaz
 ===========
 
-**Applied AI Engineer | Quantitative Researcher | Poker Pro**
+**Engineer | Quantitative Researcher | Poker Pro**
 
 I build machine-learning pipelines, quantitative trading and simulation systems, multi-agent engineering tooling, and computer-vision pipelines.
 
