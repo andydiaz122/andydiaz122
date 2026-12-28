@@ -5,9 +5,13 @@ Andrew Diaz
 
 I build machine-learning pipelines, quantitative trading and simulation systems, multi-agent engineering tooling, and computer-vision pipelines.
 
-[andrewdiaz.io](https://andrewdiaz.io/) · [Panopticon](https://panopticon-live.vercel.app/) · [APOLLO V9.3](https://andydiaz122.github.io/cpr-table-tennis-website/) · [Extended Portfolio](docs/portfolio.md)
+[andrewdiaz.io](https://andrewdiaz.io/) · [Panopticon](https://panopticon-live.vercel.app/) · [Table Tennis Quant System](https://andydiaz122.github.io/cpr-table-tennis-website/)<br>[Event Contract Failure Modes](https://andrewdiaz.io/notes/event-contract-failure-modes) · [internet-city-public](https://github.com/andydiaz122/internet-city-public) · [Extended Portfolio](docs/portfolio.md)
+
+**DataTenn** · Head-to-head tennis pricing, market depth and match simulations (2:11)
 
 https://github.com/user-attachments/assets/02294fbd-231f-4155-bb8a-4a70b95c1b8a
+
+**Panopticon** · Pose tracking with serve, forehand and backhand scores (0:08)
 
 https://github.com/user-attachments/assets/62efcf12-947a-4e5d-8eb7-cdaec8226661
 
@@ -35,7 +39,7 @@ Broadcast computer-vision pipeline for extracting candidate biomechanical measur
 
 ### Applied AI and Open Source
 
-- **NanoClaw REPL** ([PR #233](https://github.com/affaan-m/ECC/pull/233) · [Case Study](docs/case-studies/nanoclaw.md)): Upstream contribution to `affaan-m/ECC` (merged Feb 24, 2026; +599/-1 across 6 files) adding a Node.js agent REPL with persistent named sessions, dynamic skill loading, Markdown-backed state, and automated tests.
+- **NanoClaw REPL** ([PR #233](https://github.com/affaan-m/ECC/pull/233) · [Case Study](docs/case-studies/nanoclaw.md)): Upstream contribution to `affaan-m/ECC` (merged Feb 24, 2026; +599/-1 across 6 files) adding a Node.js agent REPL with persistent named sessions, startup skill loading, Markdown-backed state, and automated tests.
 - **Agent and simulation tooling**: Multi-agent engineering workflows, deterministic test suites, and local-first simulation harnesses.
 - **Client-Server System** ([Repo](https://github.com/andydiaz122/Client-Server-System-)): Earlier Python distributed file system with replication and fault-tolerant failure handling.
 
