@@ -7,6 +7,12 @@ I build machine-learning pipelines, quantitative trading and simulation systems,
 
 [andrewdiaz.io](https://andrewdiaz.io/) · [Panopticon](https://panopticon-live.vercel.app/) · [APOLLO V9.3](https://andydiaz122.github.io/cpr-table-tennis-website/) · [Extended Portfolio](docs/portfolio.md)
 
+https://github.com/user-attachments/assets/02294fbd-231f-4155-bb8a-4a70b95c1b8a
+
+https://github.com/user-attachments/assets/62efcf12-947a-4e5d-8eb7-cdaec8226661
+
+[Panopticon showcase](https://panopticon-live.vercel.app/research/doc/prc-biomechanics-pilot)
+
 Systems Built
 -------------
 
